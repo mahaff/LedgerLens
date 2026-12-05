@@ -1,0 +1,9 @@
+-r requirements.txt
+pytest>=8.0
+# test-only: render shaped Arabic text for real-OCR tests
+arabic-reshaper>=3.0
+python-bidi>=0.5
+# golden invoice PDFs + QR fixtures
+reportlab>=4.0
+qrcode>=7.4
+

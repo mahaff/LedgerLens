@@ -1,0 +1,34 @@
+{
+  "id": "07_just_under_threshold",
+  "title": "Just under 10k approval threshold",
+  "file": "invoice.pdf",
+  "fields": {
+    "invoice_number": "GLD-007",
+    "issue_date": "2026-11-10",
+    "vendor_name": "Al Noor Supplies",
+    "vendor_vat": "300000000000003",
+    "po_number": "PO-G-THRESH",
+    "iban": "SA0380000000608010167519",
+    "currency": "SAR",
+    "subtotal": "8521.74",
+    "vat_amount": "1278.26",
+    "total": "9800.00",
+    "lines": [
+      {
+        "sku": "MON-07",
+        "description": "Monitor",
+        "qty": "1",
+        "unit_price": "8521.74",
+        "line_total": "8521.74"
+      }
+    ]
+  },
+  "pipeline": {
+    "status": "exception",
+    "assigned_role": "finance_manager",
+    "exception_types": [
+      "anomaly"
+    ]
+  },
+  "notes": "Total within 5% under max_amount 10000 → anomaly"
+}

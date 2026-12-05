@@ -1,0 +1,54 @@
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+
+[theme]
+base = "light"
+primaryColor = "#1A3A52"
+backgroundColor = "#EEF1F5"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#15202B"
+linkColor = "#1A3A52"
+borderColor = "#C9D2DC"
+dataframeBorderColor = "#C9D2DC"
+font = "Figtree"
+headingFont = "Syne"
+codeFont = "IBM Plex Mono"
+baseRadius = "0.55rem"
+buttonRadius = "0.45rem"
+showWidgetBorder = true
+showSidebarBorder = true
+baseFontSize = 16
+paddingTop = "1.25rem"
+paddingBottom = "2.5rem"
+headingFontSizes = ["2.4rem", "1.65rem", "1.25rem", "1.1rem", "1rem", "0.95rem"]
+headingFontWeights = [700, 650, 600, 600, 550, 550]
+# Keep semantic accents off green/purple so status chips stay on-brand.
+redColor = "#B42318"
+orangeColor = "#B54708"
+yellowColor = "#A15C07"
+blueColor = "#175CD3"
+greenColor = "#344054"
+violetColor = "#475467"
+grayColor = "#667085"
+chartCategoricalColors = ["#1A3A52", "#9A7B4F", "#475467", "#175CD3", "#B54708", "#98A2B3"]
+
+[[theme.fontFaces]]
+family = "Syne"
+url = "https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&display=swap"
+
+[[theme.fontFaces]]
+family = "Figtree"
+url = "https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap"
+
+[[theme.fontFaces]]
+family = "IBM Plex Mono"
+url = "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
+
+[theme.sidebar]
+backgroundColor = "#0E1C28"
+secondaryBackgroundColor = "#152636"
+textColor = "#E8EEF4"
+primaryColor = "#C4A574"
+borderColor = "#2A3F51"
+linkColor = "#C4A574"

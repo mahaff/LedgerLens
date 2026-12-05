@@ -1,0 +1,32 @@
+{
+  "id": "02_clean_over_limit",
+  "title": "Clean over approval limit",
+  "file": "invoice.pdf",
+  "fields": {
+    "invoice_number": "GLD-002",
+    "issue_date": "2026-11-10",
+    "vendor_name": "Al Noor Supplies",
+    "vendor_vat": "300000000000003",
+    "po_number": "PO-G-OVER",
+    "iban": "SA0380000000608010167519",
+    "currency": "SAR",
+    "subtotal": "30000.00",
+    "vat_amount": "4500.00",
+    "total": "34500.00",
+    "lines": [
+      {
+        "sku": "LAP-01",
+        "description": "Laptop",
+        "qty": "10",
+        "unit_price": "3000.00",
+        "line_total": "30000.00"
+      }
+    ]
+  },
+  "pipeline": {
+    "status": "pending_approval",
+    "assigned_role": "finance_manager",
+    "exception_types": []
+  },
+  "notes": "Matched clean; total ≥ 10,000 → finance_manager"
+}

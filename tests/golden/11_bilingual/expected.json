@@ -1,0 +1,32 @@
+{
+  "id": "11_bilingual",
+  "title": "Bilingual invoice",
+  "file": "invoice.pdf",
+  "fields": {
+    "invoice_number": "GLD-011",
+    "issue_date": "2026-11-10",
+    "vendor_name": "Al Noor Supplies",
+    "vendor_vat": "300000000000003",
+    "po_number": "PO-G-BI",
+    "iban": "SA0380000000608010167519",
+    "currency": "SAR",
+    "subtotal": "4000.00",
+    "vat_amount": "600.00",
+    "total": "4600.00",
+    "lines": [
+      {
+        "sku": "LAP-01",
+        "description": "Laptop / حاسوب",
+        "qty": "4",
+        "unit_price": "1000.00",
+        "line_total": "4000.00"
+      }
+    ]
+  },
+  "pipeline": {
+    "status": "pending_approval",
+    "assigned_role": "approver",
+    "exception_types": []
+  },
+  "notes": "English + Arabic labels"
+}

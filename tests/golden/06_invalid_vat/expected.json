@@ -1,0 +1,34 @@
+{
+  "id": "06_invalid_vat",
+  "title": "Invalid seller VAT",
+  "file": "invoice.pdf",
+  "fields": {
+    "invoice_number": "GLD-006",
+    "issue_date": "2026-11-10",
+    "vendor_name": "Al Noor Supplies",
+    "vendor_vat": "123456789012345",
+    "po_number": "PO-G-VAT",
+    "iban": "SA0380000000608010167519",
+    "currency": "SAR",
+    "subtotal": "4000.00",
+    "vat_amount": "600.00",
+    "total": "4600.00",
+    "lines": [
+      {
+        "sku": "LAP-01",
+        "description": "Laptop",
+        "qty": "4",
+        "unit_price": "1000.00",
+        "line_total": "4000.00"
+      }
+    ]
+  },
+  "pipeline": {
+    "status": "exception",
+    "assigned_role": "ap_clerk",
+    "exception_types": [
+      "zatca_invalid"
+    ]
+  },
+  "notes": "VAT does not match 3…3 pattern; vendor_id may be null"
+}

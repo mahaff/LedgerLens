@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+supabase/
+*.pem
+*.key
+supabase/.temp/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.tools/
+# Streamlit agent skills (environment-specific symlinks)
+.agents/skills/developing-with-streamlit
+.claude/skills/developing-with-streamlit
